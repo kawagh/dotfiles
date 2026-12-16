@@ -1,0 +1,9 @@
+# WezTerm (config/wezterm/wezterm.lua) からの移行
+# 画面分割は herdr に任せるため、Ghostty 側では split 系のキーバインドを定義しない
+
+font-size = 13
+theme = Ubuntu
+background-opacity = 0.87
+
+# WezTerm の window_decorations = "RESIZE" 相当
+macos-titlebar-style = hidden

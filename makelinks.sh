@@ -18,6 +18,9 @@ mkdir -p ~/.config/wezterm
 ln -sfv ${DIR}/config/wezterm/wezterm.lua ~/.config/wezterm/wezterm.lua
 
 if [ "$(uname)" = "Darwin" ]; then
+    mkdir -p ~/.config/ghostty
+    ln -sfv ${DIR}/config/ghostty/config ~/.config/ghostty/config
+
     ln -sfv ${DIR}/config/vscode/settings.json ~/Library/Application\ Support/Code/User/settings.json
     ln -sfv ${DIR}/config/vscode/keybindings.json ~/Library/Application\ Support/Code/User/keybindings.json
 else
