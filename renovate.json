@@ -4,5 +4,15 @@
     "config:recommended",
     "github>aquaproj/aqua-renovate-config#2.13.0"
   ],
-  "enabledManagers": ["custom.regex"]
+  "enabledManagers": ["custom.regex"],
+  "packageRules": [
+    {
+      "description": "パッチ・マイナー更新は自動マージする（CI が無いのでテスト結果を待たない）",
+      "matchUpdateTypes": ["minor", "patch"],
+      "automerge": true,
+      "automergeType": "pr",
+      "platformAutomerge": false,
+      "ignoreTests": true
+    }
+  ]
 }
