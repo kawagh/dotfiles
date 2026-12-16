@@ -17,7 +17,7 @@ aqua i -a -l
 aqua -c ~/.config/aquaproj-aqua/aqua.yaml up
 ```
 
-毎週月曜に [Renovate](./.github/workflows/renovate.yml) が aqua.yaml を更新する PR を作る。マージしたら pull して `aqua i -a -l` を実行する。
+[Renovate](./.github/workflows/renovate.yml) が毎日 aqua.yaml を更新する PR を作る。パッチ・マイナー更新は自動でマージされ、メジャー更新は手動でマージする。ローカルへは自動で反映されないので、pull して `aqua i -a -l` を実行する。
 
 言語ランタイム (node など) は mise で入れる。
 
