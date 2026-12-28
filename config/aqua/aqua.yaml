@@ -8,6 +8,6 @@ registries:
 packages:
 - name: junegunn/fzf@v0.77.0
 - name: go-task/task@v3.55.0
-- name: hadolint/hadolint@v2.17.0
+- name: hadolint/hadolint@v2.18.0
 - name: Genymobile/scrcpy@v5.2
 - name: pnpm/pnpm@v12.31.0
